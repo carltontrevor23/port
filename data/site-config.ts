@@ -1,0 +1,15 @@
+export const siteConfig = {
+  name: "Carlton Ayebare",
+  initials: "CA",
+  title: "Software Engineering Student & Full-Stack Developer",
+  shortTitle: "Software Developer | Full-Stack Developer",
+  bio: "I build practical, user-focused software across web development, artificial intelligence and data-driven systems.",
+  email: "ayebarecarlton@gmail.com",
+  phone: "+256 704 240 379",
+  location: "Kampala, Uganda",
+  github: "https://github.com/carltontrevor23",
+  linkedin: "https://linkedin.com/in/carlton-ayebare-19391a311",
+  cv: "/Ayebare-Carlton-Turibarungi-CV.pdf",
+  availability: "Open to internships, collaborations and selected projects",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://your-domain.com",
+};
